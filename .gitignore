@@ -1,0 +1,15 @@
+# .NET build output
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+.vs/
+
+# local runtime state of the file store
+data/
+*.tmp
+
+# node tooling (web/)
+node_modules/
+dist/
